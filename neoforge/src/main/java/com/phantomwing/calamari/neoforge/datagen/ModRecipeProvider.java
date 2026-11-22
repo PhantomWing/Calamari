@@ -62,7 +62,8 @@ public class ModRecipeProvider extends RecipeProvider {
                         CookingBookCategory.FOOD, result, experience, 200)
                 .unlockedBy(getHasName(material), has(material))
                 .save(this.output);
-        SimpleCookingRecipeBuilder.smoking(Ingredient.of(material), RecipeCategory.FOOD, result, experience, 100)
+        // 26.3: the smoker doubles the speed itself, so the recipe takes the furnace's 200, as vanilla's do.
+        SimpleCookingRecipeBuilder.smoking(Ingredient.of(material), RecipeCategory.FOOD, result, experience, 200)
                 .unlockedBy(getHasName(material), has(material))
                 .save(this.output, Calamari.MOD_ID + ":" + resultName + "_from_smoking");
         SimpleCookingRecipeBuilder.campfireCooking(Ingredient.of(material), RecipeCategory.FOOD, result, experience, 600)
