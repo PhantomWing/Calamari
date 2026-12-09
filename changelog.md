@@ -1,7 +1,9 @@
 # 1.0.2
 
+### Additions
+- Ported to Minecraft 26.4
+
 ### Fixes
-- Fixed the mod failing to load on NeoForge 26.3.0.37 and newer, with "ModConfig$Type does not have member field COMMON". It now needs NeoForge 26.3.0.48 or newer, with Architectury API 22.0.5 or newer, and keeps the settings you already have.
 - Fixed Raw Calamari smoking in half of Raw Cod's time in a Smoker
 
 

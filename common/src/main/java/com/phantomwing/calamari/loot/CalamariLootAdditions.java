@@ -23,7 +23,7 @@ public final class CalamariLootAdditions {
     }
 
     public static void register() {
-        // Architectury 22 (26.3) hands the registries first.
+        // Architectury 22 and 23 (26.3, 26.4) hand the registries first.
         LootEvent.MODIFY_LOOT_TABLE.register((registries, key, context, builtin) -> {
             if (!builtin || !CommonConfig.generateStructureLoot()) {
                 return;

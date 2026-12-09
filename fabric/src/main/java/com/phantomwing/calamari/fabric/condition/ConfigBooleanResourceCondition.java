@@ -7,8 +7,8 @@ import com.phantomwing.calamari.Calamari;
 import com.phantomwing.calamari.fabric.config.CalamariFabricConfig;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceCondition;
 import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.resources.Identifier;
-import net.minecraft.resources.RegistryOps;
 
 /**
  * Fabric runtime handler for the {@code calamari:config_boolean} load condition — parity
@@ -32,7 +32,7 @@ public record ConfigBooleanResourceCondition(String settingId) implements Resour
     }
 
     @Override
-    public boolean test(RegistryOps.RegistryInfoLookup registryLookup) {
+    public boolean test(HolderGetter.Provider registries) {
         // Unknown ids fail the condition (entry simply absent) rather than throwing and
         // taking datapack loading down with them.
         try {
