@@ -2,6 +2,7 @@
 
 ### Fixes
 - Fixed the mod not loading on Minecraft 1.21.9
+- Fixed Raw Calamari never being pulled up while fishing
 
 
 # 1.0.1
