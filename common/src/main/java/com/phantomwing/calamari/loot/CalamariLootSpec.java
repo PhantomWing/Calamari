@@ -63,8 +63,11 @@ public final class CalamariLootSpec {
                         ModItems.COOKED_CALAMARI::get, 1, 1, List.of(() -> Items.COOKED_CHICKEN)),
 
                 // Fishing: cod -> 1 raw calamari (10% chance), matching the vanilla
-                // single-cod fishing pull.
-                new Entry("calamari_from_fishing", mc("gameplay/fishing/fish"), 0.1f,
+                // single-cod fishing pull. The root table, not the fish table nested
+                // in it: a hook rolls only the root, and only a root roll reaches the
+                // NeoForge loot modifiers and the Fabric loot mixin. Cod comes from
+                // the fish table alone, so junk and treasure are untouched.
+                new Entry("calamari_from_fishing", mc("gameplay/fishing"), 0.1f,
                         ModItems.CALAMARI::get, 1, 1, List.of(() -> Items.COD))
         );
     }
