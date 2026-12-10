@@ -1,3 +1,9 @@
+# 1.0.2
+
+### Fixes
+- Fixed Raw Calamari never being pulled up while fishing
+
+
 # 1.0.1
 ### Changes
 - Renamed Calamari to Raw Calamari, for parity with Raw Cod and the other raw foods
