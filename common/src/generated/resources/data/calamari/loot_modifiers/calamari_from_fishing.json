@@ -5,7 +5,7 @@
     "terms": [
       {
         "type": "neoforge:loot_table_id",
-        "loot_table_id": "minecraft:gameplay/fishing/fish"
+        "loot_table_id": "minecraft:gameplay/fishing"
       },
       {
         "type": "minecraft:random_chance",

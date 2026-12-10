@@ -5,6 +5,7 @@
 
 ### Fixes
 - Fixed Raw Calamari smoking in half of Raw Cod's time in a Smoker
+- Fixed Raw Calamari never being pulled up while fishing
 
 
 # 1.0.1
