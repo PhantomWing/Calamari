@@ -22,7 +22,7 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 /**
  * Game tests for the calamari loot integration — both the GLM replacements
  * (cod -> calamari) and the LootEvent additions (guardian drops, cat gift).
- * Registered by {@link CalamariGameTests} — 1.21.5 replaced the game-test
+ * Registered by {@link GameTests} — 1.21.5 replaced the game-test
  * annotations with registry-driven test functions, so these are plain static
  * methods used as {@code Consumer<GameTestHelper>}. They run against a tiny empty
  * structure ({@code calamari:empty}).

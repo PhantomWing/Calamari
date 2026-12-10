@@ -2,6 +2,7 @@
 
 ### Fixes
 - Fixed the mod not loading on Fabric for Minecraft 1.21.7
+- Fixed Raw Calamari never being pulled up while fishing
 
 
 # 1.0.1

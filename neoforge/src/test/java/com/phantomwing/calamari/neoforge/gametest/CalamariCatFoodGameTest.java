@@ -10,7 +10,7 @@ import net.minecraft.world.item.ItemStack;
 
 /**
  * Verifies raw calamari is accepted as cat food (the {@code minecraft:cat_food}
- * tag). Registered by {@link CalamariGameTests} — 1.21.5 replaced the game-test
+ * tag). Registered by {@link GameTests} — 1.21.5 replaced the game-test
  * annotations with registry-driven test functions, so this is a plain static method
  * used as a {@code Consumer<GameTestHelper>}.
  * Run headless with {@code ./gradlew :neoforge:runGameTest}.
