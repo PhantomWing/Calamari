@@ -14,7 +14,7 @@ import java.util.Optional;
 
 /**
  * Verifies the three calamari cooking recipes (furnace / smoker / campfire) are
- * actually loaded by the server. Registered by {@link CalamariGameTests}.
+ * actually loaded by the server. Registered by {@link GameTests}.
  *
  * <p>Recipes are datapack-driven, so a wrong output folder or a stale JSON shape
  * fails silently: the game simply loads fewer recipes and the item becomes
