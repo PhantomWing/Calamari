@@ -62,9 +62,9 @@ loom {
             // structure never ship in the production jar.
             source sourceSets.test
             // Declare BOTH source sets as the mod *for this run only*, so NeoForge treats
-            // the test output as mod content: it scans CalamariGameTests'
-            // @EventBusSubscriber (registering the TEST_FUNCTION entries) and loads the
-            // test_instance / structure datapack resources.
+            // the test output as mod content: it scans GameTestRegistration's
+            // @EventBusSubscriber (registering the test functions and instances) and
+            // loads the structure datapack resources.
             mods {
                 "${rootProject.mod_id}" {
                     sourceSet sourceSets.main
