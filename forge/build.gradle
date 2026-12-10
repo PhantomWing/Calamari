@@ -40,6 +40,39 @@ loom {
             name = "Data Generation"
             programArgs('--mod', datagenModId, '--all', '--output', datagenOutput, '--existing', datagenExisting)
         }
+
+        // Headless Forge game-test server: runs every test in GameTests, prints PASS/FAIL, and exits.
+        // Loom launches a server() run with the ordinary server's arguments whatever its template, so the
+        // game-test server is asked for through forge.gameTestServer, which Forge's patched Main reads: without it
+        // the run is a plain server waiting on its EULA.
+        //   ./gradlew :forge:runGameTest
+        gameTest {
+            server()
+            forgeTemplate 'gameTestServer'
+            name = "Game Test"
+            runDir "run/gametest"
+            source sourceSets.test
+            property 'forge.enableGameTest', 'true'
+            property 'forge.gameTestServer', 'true'
+            property 'forge.enabledGameTestNamespaces', 'calamari'
+            // The test source set is part of the mod in this run alone, so the client, server and datagen
+            // never carry the tests.
+            mods {
+                register('calamari') {
+                    sourceSet sourceSets.main
+                    sourceSet sourceSets.test
+                }
+            }
+        }
+    }
+}
+
+// Test-only source set for game tests. Kept out of `main` so neither the test classes nor the empty
+// structure ship in the production jar. It inherits main's full compile/runtime classpath plus main's output.
+sourceSets {
+    test {
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
     }
 }
 

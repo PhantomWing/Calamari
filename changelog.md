@@ -1,6 +1,7 @@
 # 1.0.2
 
 ### Fixes
+- Fixed the mod not loading on Java 17
 - Fixed Raw Calamari never being pulled up while fishing
 
 
